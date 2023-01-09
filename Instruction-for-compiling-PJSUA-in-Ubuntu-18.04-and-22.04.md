@@ -135,7 +135,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 # Building PJSUA2
 With reference from [here](https://docs.pjsip.org/en/latest/pjsua2/building.html),
-The PJSUA2 C++ library is built by default by PJSIP build system. Standard C++ library is required.
+the PJSUA2 C++ library is built by default by PJSIP build system. Standard C++ library is required.
 
 Install [SWIG](http://www.swig.org/)
 
