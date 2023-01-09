@@ -120,7 +120,7 @@ export LD_LIBRARY_PATH=pjnath/lib/:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=pjmedia/lib/:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=pjlib-util/lib/:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=third_party/lib/:$LD_LIBRARY_PATH
-
+sudo ldconfig /usr/local/lib
 ```
 
 
