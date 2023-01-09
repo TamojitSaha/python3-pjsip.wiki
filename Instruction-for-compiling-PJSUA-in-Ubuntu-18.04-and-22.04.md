@@ -133,6 +133,16 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
 
+If it complains about being unable to find a .so file like
+```python
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "/usr/local/lib/python3.10/dist-packages/pjsua-2.13-py3.10-linux-x86_64.egg/pjsua.py", line 60, in <module>
+    import _pjsua
+ImportError: libpjsua.so.2: cannot open shared object file: No such file or directory
+```
+run `sudo ssssssssssssssssssssssssssssssssssssssssssssssssldconfig /usr/local/lib`
+
 # Building PJSUA2
 With reference from [here](https://docs.pjsip.org/en/latest/pjsua2/building.html),
 the PJSUA2 C++ library is built by default by PJSIP build system. Standard C++ library is required.
