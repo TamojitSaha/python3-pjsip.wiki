@@ -19,7 +19,7 @@ cd pjproject-2.13
 
 export CFLAGS="-fPIC"
 
-./configure
+./configure #For compiling on Ubuntu 22.04 -> ./configure --enable-shared
 
 sudo make dep
 
@@ -100,6 +100,8 @@ Python 3.10 should be the output version.
 
 # Installing PJSIP for Python3
 ```bash
+cd python3-pjsip
+
 sudo apt install python3.10-distutils
 
 sudo apt install python3.10-dev
@@ -109,6 +111,19 @@ sudo python3 setup.py build
 sudo python3 setup.py install
 
 ```
+## Building on Ubuntu 22.04
+Navigate to `pjproject-2.13` folder and run the following commands
+```bash
+export LD_LIBRARY_PATH=pjsip/lib/:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=pjlib/lib/:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=pjnath/lib/:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=pjmedia/lib/:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=pjlib-util/lib/:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=third_party/lib/:$LD_LIBRARY_PATH
+
+```
+
+
 The operation of pjsua can directly be tested in python:
 ```bash
 tamojit@ubuntu:~/VCCS$ python3
