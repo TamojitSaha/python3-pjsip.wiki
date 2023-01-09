@@ -141,7 +141,7 @@ Traceback (most recent call last):
     import _pjsua
 ImportError: libpjsua.so.2: cannot open shared object file: No such file or directory
 ```
-run `sudo ssssssssssssssssssssssssssssssssssssssssssssssssldconfig /usr/local/lib`
+run `sudo ldconfig /usr/local/lib`
 
 # Building PJSUA2
 With reference from [here](https://docs.pjsip.org/en/latest/pjsua2/building.html),
